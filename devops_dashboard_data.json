@@ -1,0 +1,276 @@
+{
+  "overview": {
+    "total_devops_jobs_uk_2025": 4685,
+    "market_share_percentage": 7.64,
+    "median_permanent_salary_gbp": 72500,
+    "median_contract_rate_gbp": 501,
+    "top_skill": "Kubernetes",
+    "fastest_growing_skill": "Kubernetes (+13%)",
+    "leading_industry": "Technology/Software (25%)",
+    "remote_hybrid_percentage": 93
+  },
+  "salary_data": {
+    "uk_permanent": {
+      "median": 72500,
+      "range": {
+        "min": 50750,
+        "max": 100000
+      },
+      "london": 80000,
+      "outside_london": 65000
+    },
+    "uk_contract": {
+      "median_daily": 501,
+      "range_daily": {
+        "min": 384,
+        "max": 662
+      },
+      "london_daily": 525,
+      "outside_london_daily": 478,
+      "estimated_annual": 130260
+    },
+    "european_comparison": [
+      {
+        "country": "Switzerland",
+        "median": 109500,
+        "currency": "CHF"
+      },
+      {
+        "country": "Netherlands",
+        "median": 70000,
+        "currency": "EUR"
+      },
+      {
+        "country": "UK",
+        "median": 65000,
+        "currency": "GBP"
+      },
+      {
+        "country": "Germany",
+        "median": 63600,
+        "currency": "EUR"
+      },
+      {
+        "country": "France",
+        "median": 55000,
+        "currency": "EUR"
+      },
+      {
+        "country": "Bulgaria",
+        "median": 31800,
+        "currency": "EUR"
+      },
+      {
+        "country": "Poland",
+        "median": 25000,
+        "currency": "USD"
+      }
+    ]
+  },
+  "skills_demand": [
+    {
+      "skill": "Kubernetes",
+      "job_percentage": 100,
+      "growth_rate": 13,
+      "category": "Containerization"
+    },
+    {
+      "skill": "Docker",
+      "job_percentage": 59,
+      "growth_rate": 9,
+      "category": "Containerization"
+    },
+    {
+      "skill": "Python",
+      "job_percentage": 56,
+      "growth_rate": 9,
+      "category": "Programming"
+    },
+    {
+      "skill": "Jenkins",
+      "job_percentage": 35,
+      "growth_rate": 6.8,
+      "category": "CI/CD"
+    },
+    {
+      "skill": "Terraform",
+      "job_percentage": 35,
+      "growth_rate": 9,
+      "category": "Infrastructure as Code"
+    },
+    {
+      "skill": "Go",
+      "job_percentage": 30,
+      "growth_rate": 13,
+      "category": "Programming"
+    },
+    {
+      "skill": "GitLab",
+      "job_percentage": 28,
+      "growth_rate": 5,
+      "category": "CI/CD"
+    },
+    {
+      "skill": "Grafana",
+      "job_percentage": 20,
+      "growth_rate": 7,
+      "category": "Monitoring"
+    },
+    {
+      "skill": "Prometheus",
+      "job_percentage": 19,
+      "growth_rate": 8,
+      "category": "Monitoring"
+    }
+  ],
+  "industries": [
+    {
+      "name": "Technology/Software",
+      "percentage": 25,
+      "growth": "High",
+      "typical_roles": [
+        "Site Reliability Engineer",
+        "DevOps Engineer",
+        "Platform Engineer"
+      ],
+      "average_salary_gbp": 75000
+    },
+    {
+      "name": "Financial Services/FinTech",
+      "percentage": 18,
+      "growth": "High",
+      "typical_roles": [
+        "DevOps Engineer",
+        "Cloud Security Engineer",
+        "Platform Engineer"
+      ],
+      "average_salary_gbp": 85000
+    },
+    {
+      "name": "E-commerce",
+      "percentage": 15,
+      "growth": "High",
+      "typical_roles": [
+        "Cloud DevOps Engineer",
+        "Automation Engineer"
+      ],
+      "average_salary_gbp": 68000
+    },
+    {
+      "name": "Healthcare",
+      "percentage": 12,
+      "growth": "Medium",
+      "typical_roles": [
+        "Cloud DevOps Engineer",
+        "Infrastructure Engineer"
+      ],
+      "average_salary_gbp": 70000
+    },
+    {
+      "name": "Telecommunications",
+      "percentage": 9,
+      "growth": "High",
+      "typical_roles": [
+        "Network DevOps Engineer",
+        "Cloud Infrastructure Engineer"
+      ],
+      "average_salary_gbp": 72000
+    },
+    {
+      "name": "Manufacturing",
+      "percentage": 8,
+      "growth": "Medium",
+      "typical_roles": [
+        "DevOps IoT Specialist",
+        "Cloud Operations Engineer"
+      ],
+      "average_salary_gbp": 65000
+    },
+    {
+      "name": "Media/Entertainment",
+      "percentage": 7,
+      "growth": "Medium",
+      "typical_roles": [
+        "DevOps Automation Engineer",
+        "Video Streaming Engineer"
+      ],
+      "average_salary_gbp": 67000
+    },
+    {
+      "name": "Government",
+      "percentage": 6,
+      "growth": "Medium",
+      "typical_roles": [
+        "Cybersecurity DevOps Engineer",
+        "Cloud DevOps Specialist"
+      ],
+      "average_salary_gbp": 60000
+    }
+  ],
+  "market_trends": [
+    {
+      "year": 2023,
+      "total_jobs": 9685,
+      "market_percentage": 12.84
+    },
+    {
+      "year": 2024,
+      "total_jobs": 6277,
+      "market_percentage": 7.27
+    },
+    {
+      "year": 2025,
+      "total_jobs": 4685,
+      "market_percentage": 7.64
+    }
+  ],
+  "employment_types": {
+    "permanent": {
+      "percentage": 65,
+      "advantages": [
+        "Job security",
+        "Benefits package",
+        "Career progression",
+        "Training opportunities"
+      ],
+      "salary_range": "\u00a350,000 - \u00a3100,000",
+      "job_count_2025": 555
+    },
+    "contract": {
+      "percentage": 35,
+      "advantages": [
+        "Higher daily rates",
+        "Flexibility",
+        "Varied experience",
+        "Immediate availability"
+      ],
+      "rate_range": "\u00a3400 - \u00a31,000+ per day",
+      "job_count_2025": 654
+    }
+  },
+  "work_arrangements": {
+    "hybrid": 68,
+    "fully_remote": 25,
+    "office_only": 7
+  },
+  "regional_data": {
+    "london": {
+      "permanent_median": 80000,
+      "contract_daily": 525,
+      "job_percentage": 45
+    },
+    "outside_london": {
+      "permanent_median": 65000,
+      "contract_daily": 478,
+      "job_percentage": 55
+    }
+  },
+  "key_insights": [
+    "DevOps job market has stabilized after 2023 decline",
+    "Kubernetes remains essential skill (100% of job postings)",
+    "Financial Services offers highest salaries (\u00a385k average)",
+    "93% of roles offer remote/hybrid working",
+    "Contract rates averaging \u00a3130k+ annually",
+    "Strong demand for cloud-native technologies"
+  ]
+}

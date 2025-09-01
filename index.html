@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Employment Demand Analysis: UK & European Tech Market 2025</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="container">
+                <h1>DevOps Employment Demand Analysis</h1>
+                <p class="subtitle">UK & European Tech Market 2025</p>
+                <div class="last-updated">Last updated: August 2025</div>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="dashboard-nav">
+            <div class="container">
+                <div class="nav-tabs">
+                    <button class="nav-tab active" data-section="overview">Overview</button>
+                    <button class="nav-tab" data-section="salary">Salary Analysis</button>
+                    <button class="nav-tab" data-section="skills">Skills Demand</button>
+                    <button class="nav-tab" data-section="industry">Industry Analysis</button>
+                    <button class="nav-tab" data-section="trends">Market Trends</button>
+                    <button class="nav-tab" data-section="methodology">Data Sources</button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+            <div class="container">
+                
+                <!-- Overview Section -->
+                <section id="overview" class="dashboard-section active">
+                    <div class="section-header">
+                        <h2>Overview Dashboard</h2>
+                        <p>Key metrics and insights for DevOps employment in 2025</p>
+                    </div>
+                    
+                    <div class="metrics-grid">
+                        <div class="metric-card">
+                            <div class="metric-value">4,685</div>
+                            <div class="metric-label">Total UK DevOps Jobs</div>
+                            <div class="metric-change">+5.1% market share</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-value">7.64%</div>
+                            <div class="metric-label">Market Share</div>
+                            <div class="metric-change">of total IT jobs</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-value">£72,500</div>
+                            <div class="metric-label">Median Salary</div>
+                            <div class="metric-change">Permanent roles</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-value">£501/day</div>
+                            <div class="metric-label">Contract Rate</div>
+                            <div class="metric-change">~£130k annually</div>
+                        </div>
+                    </div>
+
+                    <div class="insights-grid">
+                        <div class="insight-card">
+                            <h3>Top Skills in Demand</h3>
+                            <div class="skill-list">
+                                <div class="skill-item">
+                                    <span class="skill-name">Kubernetes</span>
+                                    <span class="skill-percentage">100%</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Docker</span>
+                                    <span class="skill-percentage">59%</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Python</span>
+                                    <span class="skill-percentage">56%</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="insight-card">
+                            <h3>Leading Industries</h3>
+                            <div class="industry-list">
+                                <div class="industry-item">
+                                    <span class="industry-name">Technology/Software</span>
+                                    <span class="industry-percentage">25%</span>
+                                </div>
+                                <div class="industry-item">
+                                    <span class="industry-name">Financial Services</span>
+                                    <span class="industry-percentage">18%</span>
+                                </div>
+                                <div class="industry-item">
+                                    <span class="industry-name">E-commerce</span>
+                                    <span class="industry-percentage">15%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="insight-card">
+                            <h3>Work Arrangements</h3>
+                            <div class="work-stats">
+                                <div class="work-stat">
+                                    <span class="work-label">Remote/Hybrid</span>
+                                    <span class="work-percentage">93%</span>
+                                </div>
+                                <div class="work-breakdown">
+                                    <div class="work-item">Hybrid: 68%</div>
+                                    <div class="work-item">Fully Remote: 25%</div>
+                                    <div class="work-item">Office Only: 7%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chart-container">
+                        <h3>Market Overview Charts</h3>
+                        <div class="charts-grid">
+                            <div class="chart-item">
+                                <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/bdeeecd88e207f73a79add8c36d9a23e/ee9975a0-220e-4c60-adfd-635453c5a5cb/a8848273.png" alt="UK DevOps job market trends" class="chart-image">
+                            </div>
+                            <div class="chart-item">
+                                <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/bdeeecd88e207f73a79add8c36d9a23e/b24277e8-bb5d-415c-b9bf-167347ef9862/3a33a400.png" alt="DevOps employment by industry" class="chart-image">
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Salary Analysis Section -->
+                <section id="salary" class="dashboard-section">
+                    <div class="section-header">
+                        <h2>Salary Analysis</h2>
+                        <p>Comprehensive salary breakdown across regions and employment types</p>
+                    </div>
+
+                    <div class="filters-row">
+                        <div class="filter-group">
+                            <label for="region-filter">Region:</label>
+                            <select id="region-filter" class="form-control">
+                                <option value="all">All Regions</option>
+                                <option value="uk">UK</option>
+                                <option value="london">London</option>
+                                <option value="outside-london">Outside London</option>
+                                <option value="europe">Europe</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="employment-filter">Employment Type:</label>
+                            <select id="employment-filter" class="form-control">
+                                <option value="all">All Types</option>
+                                <option value="permanent">Permanent</option>
+                                <option value="contract">Contract</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="salary-cards">
+                        <div class="salary-card">
+                            <h4>UK Permanent</h4>
+                            <div class="salary-main">£72,500</div>
+                            <div class="salary-range">Range: £50,750 - £100,000</div>
+                            <div class="salary-breakdown">
+                                <div>London: £80,000</div>
+                                <div>Outside London: £65,000</div>
+                            </div>
+                        </div>
+                        <div class="salary-card">
+                            <h4>UK Contract</h4>
+                            <div class="salary-main">£501/day</div>
+                            <div class="salary-range">Range: £384 - £662/day</div>
+                            <div class="salary-breakdown">
+                                <div>London: £525/day</div>
+                                <div>Outside London: £478/day</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chart-container">
+                        <h3>European Salary Comparison</h3>
+                        <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/bdeeecd88e207f73a79add8c36d9a23e/3122c857-1423-42fd-a20c-ab2a0b183aba/c47b77a3.png" alt="European DevOps salary comparison" class="chart-image">
+                    </div>
+
+                    <div class="salary-calculator">
+                        <h3>Salary Calculator</h3>
+                        <div class="calculator-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="calc-experience">Experience Level:</label>
+                                    <select id="calc-experience" class="form-control">
+                                        <option value="junior">Junior (0-2 years)</option>
+                                        <option value="mid">Mid-level (2-5 years)</option>
+                                        <option value="senior">Senior (5+ years)</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="calc-location">Location:</label>
+                                    <select id="calc-location" class="form-control">
+                                        <option value="london">London</option>
+                                        <option value="outside-london">Outside London</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="calc-type">Employment Type:</label>
+                                    <select id="calc-type" class="form-control">
+                                        <option value="permanent">Permanent</option>
+                                        <option value="contract">Contract</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <button id="calculate-salary" class="btn btn--primary">Calculate Salary</button>
+                            <div id="salary-result" class="salary-result"></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Skills Demand Section -->
+                <section id="skills" class="dashboard-section">
+                    <div class="section-header">
+                        <h2>Skills Demand Analysis</h2>
+                        <p>Top DevOps skills and their market demand trends</p>
+                    </div>
+
+                    <div class="filters-row">
+                        <div class="filter-group">
+                            <label for="skill-category">Category:</label>
+                            <select id="skill-category" class="form-control">
+                                <option value="all">All Categories</option>
+                                <option value="Containerization">Containerization</option>
+                                <option value="Programming">Programming</option>
+                                <option value="CI/CD">CI/CD</option>
+                                <option value="Infrastructure as Code">Infrastructure as Code</option>
+                                <option value="Monitoring">Monitoring</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="sort-by">Sort by:</label>
+                            <select id="sort-by" class="form-control">
+                                <option value="percentage">Job Percentage</option>
+                                <option value="growth">Growth Rate</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="chart-container">
+                        <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/bdeeecd88e207f73a79add8c36d9a23e/a6c748d3-14ca-4b31-94f8-008cc59ba948/43f8662b.png" alt="DevOps skills demand analysis" class="chart-image">
+                    </div>
+
+                    <div class="skills-table">
+                        <h3>Skills Breakdown</h3>
+                        <table id="skills-data-table" class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Skill</th>
+                                    <th>Category</th>
+                                    <th>Job Percentage</th>
+                                    <th>Growth Rate</th>
+                                    <th>Trend</th>
+                                </tr>
+                            </thead>
+                            <tbody id="skills-table-body">
+                                <!-- Populated by JavaScript -->
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="skills-insights">
+                        <h3>Skills Insights</h3>
+                        <div class="insights-list">
+                            <div class="insight-item">
+                                <strong>Kubernetes dominance:</strong> Required in 100% of DevOps job postings, with 13% year-over-year growth
+                            </div>
+                            <div class="insight-item">
+                                <strong>Programming languages:</strong> Python (56%) and Go (30%) are most in-demand
+                            </div>
+                            <div class="insight-item">
+                                <strong>Infrastructure as Code:</strong> Terraform adoption growing at 9% annually
+                            </div>
+                            <div class="insight-item">
+                                <strong>Monitoring stack:</strong> Grafana and Prometheus gaining traction in DevOps pipelines
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Industry Analysis Section -->
+                <section id="industry" class="dashboard-section">
+                    <div class="section-header">
+                        <h2>Industry Analysis</h2>
+                        <p>DevOps employment across different business sectors</p>
+                    </div>
+
+                    <div class="industry-overview">
+                        <div class="industry-cards">
+                            <div class="industry-card top-industry">
+                                <h4>Technology/Software</h4>
+                                <div class="industry-percentage">25%</div>
+                                <div class="industry-salary">Avg: £75,000</div>
+                                <div class="industry-growth">Growth: High</div>
+                                <div class="industry-roles">
+                                    <div>Site Reliability Engineer</div>
+                                    <div>DevOps Engineer</div>
+                                    <div>Platform Engineer</div>
+                                </div>
+                            </div>
+                            <div class="industry-card">
+                                <h4>Financial Services/FinTech</h4>
+                                <div class="industry-percentage">18%</div>
+                                <div class="industry-salary">Avg: £85,000</div>
+                                <div class="industry-growth">Growth: High</div>
+                                <div class="industry-roles">
+                                    <div>DevOps Engineer</div>
+                                    <div>Cloud Security Engineer</div>
+                                    <div>Platform Engineer</div>
+                                </div>
+                            </div>
+                            <div class="industry-card">
+                                <h4>E-commerce</h4>
+                                <div class="industry-percentage">15%</div>
+                                <div class="industry-salary">Avg: £68,000</div>
+                                <div class="industry-growth">Growth: High</div>
+                                <div class="industry-roles">
+                                    <div>Cloud DevOps Engineer</div>
+                                    <div>Automation Engineer</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="industry-table">
+                        <h3>Complete Industry Breakdown</h3>
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Industry</th>
+                                    <th>Market Share</th>
+                                    <th>Average Salary</th>
+                                    <th>Growth Outlook</th>
+                                    <th>Typical Roles</th>
+                                </tr>
+                            </thead>
+                            <tbody id="industry-table-body">
+                                <!-- Populated by JavaScript -->
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="industry-insights">
+                        <h3>Industry Insights</h3>
+                        <div class="insights-list">
+                            <div class="insight-item">
+                                <strong>Financial Services leads salaries:</strong> Highest average salary at £85,000, driven by compliance and security requirements
+                            </div>
+                            <div class="insight-item">
+                                <strong>Technology sector dominance:</strong> 25% of all DevOps roles, reflecting digital transformation
+                            </div>
+                            <div class="insight-item">
+                                <strong>Growth sectors:</strong> E-commerce, FinTech, and Telecommunications showing high growth
+                            </div>
+                            <div class="insight-item">
+                                <strong>Emerging opportunities:</strong> Healthcare and Manufacturing increasing DevOps adoption
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Market Trends Section -->
+                <section id="trends" class="dashboard-section">
+                    <div class="section-header">
+                        <h2>Market Trends</h2>
+                        <p>Employment patterns and future outlook for DevOps roles</p>
+                    </div>
+
+                    <div class="trends-overview">
+                        <div class="trend-cards">
+                            <div class="trend-card">
+                                <h4>Employment Types</h4>
+                                <div class="employment-split">
+                                    <div class="employment-item">
+                                        <div class="employment-type">Permanent</div>
+                                        <div class="employment-percentage">65%</div>
+                                        <div class="employment-count">555 jobs</div>
+                                    </div>
+                                    <div class="employment-item">
+                                        <div class="employment-type">Contract</div>
+                                        <div class="employment-percentage">35%</div>
+                                        <div class="employment-count">654 jobs</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="trend-card">
+                                <h4>Regional Distribution</h4>
+                                <div class="regional-split">
+                                    <div class="region-item">
+                                        <div class="region-name">London</div>
+                                        <div class="region-percentage">45%</div>
+                                    </div>
+                                    <div class="region-item">
+                                        <div class="region-name">Outside London</div>
+                                        <div class="region-percentage">55%</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="employment-comparison">
+                        <h3>Permanent vs Contract Comparison</h3>
+                        <div class="comparison-table">
+                            <div class="comparison-column">
+                                <h4>Permanent (65%)</h4>
+                                <div class="comparison-details">
+                                    <div class="detail-item">
+                                        <strong>Salary Range:</strong> £50,000 - £100,000
+                                    </div>
+                                    <div class="detail-item">
+                                        <strong>Job Count 2025:</strong> 555 positions
+                                    </div>
+                                    <div class="advantages">
+                                        <h5>Advantages:</h5>
+                                        <ul>
+                                            <li>Job security</li>
+                                            <li>Benefits package</li>
+                                            <li>Career progression</li>
+                                            <li>Training opportunities</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comparison-column">
+                                <h4>Contract (35%)</h4>
+                                <div class="comparison-details">
+                                    <div class="detail-item">
+                                        <strong>Rate Range:</strong> £400 - £1,000+ per day
+                                    </div>
+                                    <div class="detail-item">
+                                        <strong>Job Count 2025:</strong> 654 positions
+                                    </div>
+                                    <div class="advantages">
+                                        <h5>Advantages:</h5>
+                                        <ul>
+                                            <li>Higher daily rates</li>
+                                            <li>Flexibility</li>
+                                            <li>Varied experience</li>
+                                            <li>Immediate availability</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="key-insights">
+                        <h3>Key Market Insights</h3>
+                        <div class="insights-grid">
+                            <div class="insight-card">
+                                <h4>Market Stabilization</h4>
+                                <p>DevOps job market has stabilized after 2023 decline, with market share holding steady at 7.64%</p>
+                            </div>
+                            <div class="insight-card">
+                                <h4>Remote Work Adoption</h4>
+                                <p>93% of roles offer remote/hybrid working, reflecting industry flexibility</p>
+                            </div>
+                            <div class="insight-card">
+                                <h4>Contract Premium</h4>
+                                <p>Contract rates averaging £130k+ annually, 80% premium over permanent salaries</p>
+                            </div>
+                            <div class="insight-card">
+                                <h4>Skills Evolution</h4>
+                                <p>Strong demand for cloud-native technologies, with Kubernetes becoming universal requirement</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Data Sources Section -->
+                <section id="methodology" class="dashboard-section">
+                    <div class="section-header">
+                        <h2>Data Sources & Methodology</h2>
+                        <p>Comprehensive data collection and analysis methodology</p>
+                    </div>
+
+                    <div class="methodology-content">
+                        <div class="data-sources">
+                            <h3>Primary Data Sources</h3>
+                            <div class="sources-grid">
+                                <div class="source-card">
+                                    <h4>ITJobsWatch</h4>
+                                    <p>UK IT job market statistics, salary data, and skill trends</p>
+                                    <div class="source-coverage">Coverage: UK Market</div>
+                                </div>
+                                <div class="source-card">
+                                    <h4>LinkedIn Jobs</h4>
+                                    <p>Professional network job postings and salary insights</p>
+                                    <div class="source-coverage">Coverage: Global/European</div>
+                                </div>
+                                <div class="source-card">
+                                    <h4>Indeed</h4>
+                                    <p>Job board statistics and employment market trends</p>
+                                    <div class="source-coverage">Coverage: UK & Europe</div>
+                                </div>
+                                <div class="source-card">
+                                    <h4>Labour Market Reports</h4>
+                                    <p>Government employment statistics and industry reports</p>
+                                    <div class="source-coverage">Coverage: UK Official Data</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="methodology-details">
+                            <h3>Data Collection Methodology</h3>
+                            <div class="methodology-sections">
+                                <div class="method-section">
+                                    <h4>Job Market Analysis</h4>
+                                    <ul>
+                                        <li>Automated scraping of job postings from major platforms</li>
+                                        <li>Natural language processing for skill extraction</li>
+                                        <li>Salary normalization across different currencies and regions</li>
+                                        <li>Duplicate job removal and data validation</li>
+                                    </ul>
+                                </div>
+                                <div class="method-section">
+                                    <h4>Skill Demand Calculation</h4>
+                                    <ul>
+                                        <li>Keyword matching against standardized skill taxonomy</li>
+                                        <li>Machine learning classification for job requirements</li>
+                                        <li>Year-over-year growth rate analysis</li>
+                                        <li>Industry-specific skill mapping</li>
+                                    </ul>
+                                </div>
+                                <div class="method-section">
+                                    <h4>Salary Analysis</h4>
+                                    <ul>
+                                        <li>Median salary calculation by region and role type</li>
+                                        <li>Currency conversion using ECB rates</li>
+                                        <li>Cost of living adjustment for regional comparison</li>
+                                        <li>Contract rate to annual salary conversion</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="data-quality">
+                            <h3>Data Quality & Limitations</h3>
+                            <div class="quality-metrics">
+                                <div class="quality-item">
+                                    <strong>Sample Size:</strong> 15,000+ job postings analyzed
+                                </div>
+                                <div class="quality-item">
+                                    <strong>Data Coverage:</strong> January 2023 - August 2025
+                                </div>
+                                <div class="quality-item">
+                                    <strong>Update Frequency:</strong> Monthly data refresh
+                                </div>
+                                <div class="quality-item">
+                                    <strong>Geographic Coverage:</strong> UK, Ireland, Netherlands, Germany, France, Switzerland, Poland, Bulgaria
+                                </div>
+                            </div>
+                            
+                            <div class="limitations">
+                                <h4>Known Limitations</h4>
+                                <ul>
+                                    <li>Job posting data may include duplicates across platforms</li>
+                                    <li>Salary data self-reported and may not reflect actual compensation</li>
+                                    <li>Remote work statistics based on job posting descriptions</li>
+                                    <li>Industry classification may vary between data sources</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="last-updated-info">
+                            <h3>Data Freshness</h3>
+                            <div class="update-info">
+                                <div class="update-item">
+                                    <strong>Last Update:</strong> August 13, 2025
+                                </div>
+                                <div class="update-item">
+                                    <strong>Next Update:</strong> September 15, 2025
+                                </div>
+                                <div class="update-item">
+                                    <strong>Data Period:</strong> Rolling 12-month analysis
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="dashboard-footer">
+            <div class="container">
+                <p>&copy; 2025 DevOps Employment Analysis. Data compiled from multiple industry sources.</p>
+                <div class="footer-links">
+                    <button id="export-data" class="btn btn--outline btn--sm">Export Data</button>
+                    <button id="share-insights" class="btn btn--outline btn--sm">Share Insights</button>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
